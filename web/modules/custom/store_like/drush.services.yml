@@ -1,0 +1,5 @@
+services:
+  store_like.commands:
+    class: \Drupal\store_like\Commands\SeedStoresCommand
+    tags:
+      - { name: drush.command }

@@ -1,0 +1,5 @@
+name: Store Like
+type: module
+description: Adds like counter to Store content type
+core_version_requirement: ^9 || ^10
+package: Custom

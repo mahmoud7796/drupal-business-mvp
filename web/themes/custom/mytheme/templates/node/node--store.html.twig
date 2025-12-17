@@ -1,0 +1,36 @@
+{#
+/**
+ * @file
+ * Theme override for Store content type.
+ */
+#}
+<article{{ attributes.addClass('node', 'node--store') }}>
+  <header>
+    {{ title_prefix }}
+    <h2{{ title_attributes }}>
+      <a href="{{ url }}" rel="bookmark">{{ label }}</a>
+    </h2>
+    {{ title_suffix }}
+  </header>
+
+  <div{{ content_attributes.addClass('node__content') }}>
+    {{ content.body }}
+    
+    {% if content.field_city %}
+      <div class="field-city">
+        <strong>City:</strong> {{ content.field_city }}
+      </div>
+    {% endif %}
+    
+    {% if content.field_category %}
+      <div class="field-category">
+        <strong>Category:</strong> {{ content.field_category }}
+      </div>
+    {% endif %}
+    
+    <div class="likes-section">
+      <span class="likes-count">❤️ {{ node.field_likes.value ?? 0 }} Likes</span>
+      <a href="{{ path('store_like.like', {'node': node.id}) }}" class="button-like">👍 Like</a>
+    </div>
+  </div>
+</article>

@@ -1,0 +1,13 @@
+name: My Theme
+type: theme
+description: 'Custom theme for Drupal Business MVP'
+core_version_requirement: ^10 || ^11
+base theme: false
+
+libraries:
+  - mytheme/global-styling
+
+regions:
+  header: Header
+  content: Content
+  footer: Footer

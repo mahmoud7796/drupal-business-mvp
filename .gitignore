@@ -1,0 +1,29 @@
+# Composer dependencies
+/vendor/
+
+# Drupal files directory (uploads, images, cache)
+web/sites/*/files/
+
+# Sensitive configuration
+web/sites/*/settings.php
+web/sites/*/services.yml
+
+# Environment files
+.env
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+
+# Node / frontend (if any)
+node_modules/
+
+# Temporary & cache
+/tmp/

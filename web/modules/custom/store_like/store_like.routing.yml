@@ -1,0 +1,7 @@
+store_like.like:
+  path: '/store/{node}/like'
+  defaults:
+    _controller: '\Drupal\store_like\Controller\StoreLikeController::like'
+    _title: 'Like store'
+  requirements:
+    _permission: 'access content'

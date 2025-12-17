@@ -1,0 +1,13 @@
+<?php
+
+/**
+ * @file
+ * Install file for Store Like module.
+ */
+
+/**
+ * Implements hook_install().
+ */
+function store_like_install() {
+  // Seed data will be added via drush command or manually
+}
